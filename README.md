@@ -10,8 +10,8 @@ Expert in [technical and creative writing](https://codewithgeeky.hashnode.dev), 
 <br/>
 > When I'm not coding, you can find me writing articles or curating content for my [blog](https://dotolushola.substack.com).
 
-### 🛠️ Proficient Programming Languages
-![image](https://img.shields.io/badge/Typescript-fff?style=for-the-badge&logo=typescript) &nbsp; ![image](https://img.shields.io/badge/Rust-92340b?style=for-the-badge&logo=rust)
+### 🛠️ Proficient Programming Language
+![image](https://img.shields.io/badge/Typescript-fff?style=for-the-badge&logo=typescript)
 
 <!--  &nbsp; ![image](https://img.shields.io/badge/PHP-222222?style=for-the-badge&logo=php)  -->
 
