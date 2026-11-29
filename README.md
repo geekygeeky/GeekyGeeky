@@ -53,7 +53,7 @@ Expert in [technical and creative writing](https://codewithgeeky.hashnode.dev), 
 
 **Uncentered** - A collection of curated life lessons, self-help topics, and general knowledge.
 
-> Stay updated with my latest articles and insights by subscribing to my newsletter!
+> Stay updated with the latest letters and insights by subscribing to Uncentered newsletter!
   
 👉 [Subscribe For Free](https://uncentered.substack.com)
 
