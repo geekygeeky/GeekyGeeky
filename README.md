@@ -72,8 +72,8 @@ Here are some of my projects on GitHub:
 ## ✉️ How to Reach Me
 
 Let’s bring your next product idea to life and make it stand out:
-- 🌐 Website: [Digital Bio](https://olushola.site)
-- 📧 Email: [hello[at]olushola.site](mailto:hello@olushola.site)
+<!--- 🌐 Website: [Yarde Bio](https://yarde.ng/olushola/portfolio) -->
+<!-- - 📧 Email: [hello[at]olushola.site](mailto:hello@olushola.site) -->
 - 📬 LinkedIn: [Let’s work together! Connect with me](https://linkedin.com/in/geekygeeky)
 - 🐦 X(Twitter): [Send a DM](https://twitter.com/dotolushola)
 
@@ -87,7 +87,7 @@ Here are the blogs where I write about my experiences, coding tutorials, and the
 	- Topics: Coding trends, Programming tutorials, Step-by-step project development guide.
 	- Published Articles: 10+
 
-- [Medium Scribbles](https://medium.com/dotolushola)
+- [Medium Scribbles](https://dotolushola.medium.com)
 	- Topics: Personal experiences, tech & coding, self-help, general education.
 	- Published Articles: 10+
  
