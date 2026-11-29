@@ -18,7 +18,7 @@ Expert in [technical and creative writing](https://codewithgeeky.hashnode.dev), 
 <!-- &nbsp; ![image](https://img.shields.io/badge/Solidity-000000?style=for-the-badge&logo=solidity) -->
 
 ### 👨‍💻Frequently Used Tech Stack
-![image](https://img.shields.io/badge/PostgreSQL-000000?style=for-the-badge&logo=postgresql) &nbsp; ![image](https://img.shields.io/badge/Node.js-222222?style=for-the-badge&logo=node.js) &nbsp; ![image](https://img.shields.io/badge/Bun-AB7A49?style=for-the-badge&logo=bun) &nbsp;  ![image](https://img.shields.io/badge/React-444444?style=for-the-badge&logo=react) &nbsp; ![image](https://img.shields.io/badge/Solana-222?style=for-the-badge&logo=solana) 
+![image](https://img.shields.io/badge/PostgreSQL-000000?style=for-the-badge&logo=postgresql) &nbsp; ![image](https://img.shields.io/badge/Node.js-222222?style=for-the-badge&logo=node.js) &nbsp; ![image](https://img.shields.io/badge/Bun-AB7A49?style=for-the-badge&logo=bun) &nbsp;  ![image](https://img.shields.io/badge/React-444444?style=for-the-badge&logo=react) &nbsp;
 
 <!-- > I’m not limited to the technologies above; I choose the best tools to complete the job, building products across multiple platforms. -->
 
@@ -87,7 +87,7 @@ Here are the blogs where I write about my experiences, coding tutorials, and the
 	- Topics: Coding trends, Programming tutorials, Step-by-step project development guide.
 	- Published Articles: 10+
 
-- [Medium Scribbles](https://notes.olushola.site)
+- [Medium Scribbles](https://medium.com/dotolushola)
 	- Topics: Personal experiences, tech & coding, self-help, general education.
 	- Published Articles: 10+
  
