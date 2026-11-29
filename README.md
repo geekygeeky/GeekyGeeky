@@ -51,11 +51,11 @@ Expert in [technical and creative writing](https://codewithgeeky.hashnode.dev), 
 
 ## 📰 Newsletter
 
-**Olushola's MindStack** - A collection of curated life lessons, self-help topics, and general knowledge.
+**Uncentered** - A collection of curated life lessons, self-help topics, and general knowledge.
 
 > Stay updated with the latest letters and insights by subscribing to Uncentered newsletter!
   
-👉 [Subscribe For Free](https://dotolushola.substack.com)
+👉 [Subscribe For Free](https://uncentered.substack.com)
 
 ---
 
