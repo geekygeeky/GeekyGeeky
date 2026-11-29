@@ -51,11 +51,11 @@ Expert in [technical and creative writing](https://codewithgeeky.hashnode.dev), 
 
 ## 📰 Newsletter
 
-**Olushola's MindStack** - A collection of curated life lessons, self-help topics, and general knowledge.
+**Uncentered** - A collection of curated life lessons, self-help topics, and general knowledge.
 
 > Stay updated with my latest articles and insights by subscribing to my newsletter!
   
-👉 [Subscribe For Free](https://dotolushola.substack.com)
+👉 [Subscribe For Free](https://uncentered.substack.com)
 
 ---
 
@@ -142,7 +142,7 @@ I strive to keep learning, contribute more to open-source, and help others throu
 <!-- &nbsp;&nbsp; [![image](https://img.shields.io/badge/Follow_me-000000?style=for-the-badge&logo=x&logoColor=white)](https://www.twitter.com/codewithgeeky/) 
  &nbsp;&nbsp;[![image](https://img.shields.io/badge/Explore_videos-ffffff?style=for-the-badge&logo=tiktok&logoColor=000000)](https://www.tiktok.com/@codewithgeeky/) -->
 
----
+<!-- --- -->
 
 > *"The only way to do great work is to love what you do." - Steve Jobs*
 
