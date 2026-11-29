@@ -2,8 +2,6 @@
 
 <!-- **Welcome to my corner of the web!**  -->
 
-
-
 I help product owners build and **scale** applications, reduce operational **costs**, and improve response times.
 <br /><br />
 [![Schedule call](https://img.shields.io/badge/Schedule_call_📅-222?style=for-the-badge&logo=calendar)](https://calendly.com/tobyolushola/schedule)
@@ -132,8 +130,10 @@ I strive to keep learning, contribute more to open-source, and help others throu
 -->
 ---
 
+<!--
 ## 📫 Connect with me
 [![image](https://img.shields.io/badge/Send_a_DM-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/geekygeeky/) &nbsp; [![image](https://img.shields.io/badge/Micro_blog-eeeeee?style=for-the-badge&logo=x&logoColor=000000)](https://www.x.com/dotolushola/) &nbsp; [![image](https://img.shields.io/badge/Stay_updated-ffffff?style=for-the-badge&logo=instagram&logoColor=E4405F)](https://www.instagram.com/dotolushola/) &nbsp; [![image](https://img.shields.io/badge/Coding_contents_IG-ffffff?style=for-the-badge&logo=instagram&logoColor=E4405F)](https://www.instagram.com/codewithgeeky/) &nbsp; [![image](https://img.shields.io/badge/Coding_contents-ffffff?style=for-the-badge&logo=tiktok&logoColor=000000)](https://www.tiktok.com/@codewithgeeky/) 
+-->
 <!-- &nbsp; &nbsp; [![image](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/geekygeeky/) -->
 
 
